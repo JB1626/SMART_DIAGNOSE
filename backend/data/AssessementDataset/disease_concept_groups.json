@@ -1,0 +1,1848 @@
+{
+  "Asthma": {
+    "definition": {
+      "chronic_airway_disease": {
+        "weight": "critical",
+        "keywords": [
+          "chronic",
+          "long term",
+          "persistent"
+        ]
+      },
+      "airway_inflammation": {
+        "weight": "critical",
+        "keywords": [
+          "airway inflammation",
+          "inflamed airways",
+          "inflammation of airways"
+        ]
+      },
+      "reversible_obstruction": {
+        "weight": "important",
+        "keywords": [
+          "reversible",
+          "variable airflow",
+          "bronchodilator response",
+          "reversible obstruction"
+        ]
+      }
+    },
+
+    "causes": {
+      "airway_inflammation": {
+        "weight": "critical",
+        "keywords": [
+          "airway inflammation",
+          "inflamed airways"
+        ]
+      },
+      "environmental_triggers": {
+        "weight": "critical",
+        "keywords": [
+          "allergens",
+          "pollution",
+          "smoke",
+          "dust",
+          "cold air",
+          "irritants"
+        ]
+      },
+      "genetic_susceptibility": {
+        "weight": "important",
+        "keywords": [
+          "genetic",
+          "family history",
+          "hereditary",
+          "predisposition"
+        ]
+      },
+      "respiratory_infections": {
+        "weight": "supplementary",
+        "keywords": [
+          "viral infection",
+          "respiratory infection",
+          "cold",
+          "flu"
+        ]
+      }
+    },
+
+    "symptoms": {
+      "core_respiratory_symptoms": {
+        "weight": "critical",
+        "keywords": [
+          "wheezing",
+          "shortness of breath",
+          "breathlessness",
+          "chest tightness",
+          "cough"
+        ]
+      },
+      "episodic_nature": {
+        "weight": "important",
+        "keywords": [
+          "episodic",
+          "intermittent",
+          "comes and goes"
+        ]
+      },
+      "nocturnal_worsening": {
+        "weight": "supplementary",
+        "keywords": [
+          "night",
+          "early morning",
+          "worse at night"
+        ]
+      }
+    },
+
+    "diagnosis": {
+      "spirometry": {
+        "weight": "critical",
+        "keywords": [
+          "spirometry",
+          "lung function test"
+        ]
+      },
+      "reversibility_testing": {
+        "weight": "critical",
+        "keywords": [
+          "reversible",
+          "bronchodilator response",
+          "improves after inhaler"
+        ]
+      },
+      "clinical_history": {
+        "weight": "important",
+        "keywords": [
+          "clinical history",
+          "symptom pattern",
+          "medical history"
+        ]
+      }
+    },
+
+    "treatment": {
+      "anti_inflammatory_controllers": {
+        "weight": "critical",
+        "keywords": [
+          "inhaled corticosteroids",
+          "steroids",
+          "controller medication"
+        ]
+      },
+      "bronchodilator_relief": {
+        "weight": "critical",
+        "keywords": [
+          "bronchodilators",
+          "reliever inhaler",
+          "short acting beta agonist",
+          "salbutamol"
+        ]
+      },
+      "trigger_avoidance": {
+        "weight": "important",
+        "keywords": [
+          "avoid triggers",
+          "allergen avoidance",
+          "trigger control"
+        ]
+      }
+    },
+
+    "complications": {
+      "acute_exacerbations": {
+        "weight": "critical",
+        "keywords": [
+          "asthma attack",
+          "exacerbation",
+          "acute attack",
+          "emergency"
+        ]
+      },
+      "airway_remodeling": {
+        "weight": "important",
+        "keywords": [
+          "airway remodeling",
+          "permanent airway changes"
+        ]
+      },
+      "respiratory_failure": {
+        "weight": "supplementary",
+        "keywords": [
+          "respiratory failure",
+          "hospitalization"
+        ]
+      }
+    },
+
+    "prevention": {
+      "trigger_control": {
+        "weight": "critical",
+        "keywords": [
+          "avoid triggers",
+          "reduce exposure"
+        ]
+      },
+      "medication_adherence": {
+        "weight": "important",
+        "keywords": [
+          "regular inhaler",
+          "controller adherence",
+          "medication compliance"
+        ]
+      },
+      "action_plan": {
+        "weight": "supplementary",
+        "keywords": [
+          "asthma action plan",
+          "patient education"
+        ]
+      }
+    }
+  },
+  
+  "Type 2 Diabetes Mellitus": {
+    "definition": {
+      "chronic_metabolic_disorder": {
+        "weight": "critical",
+        "keywords": ["chronic", "long term", "metabolic disorder"]
+      },
+      "insulin_resistance": {
+        "weight": "critical",
+        "keywords": ["insulin resistance", "resistant to insulin"]
+      },
+      "hyperglycemia": {
+        "weight": "important",
+        "keywords": ["high blood sugar", "hyperglycemia", "elevated glucose"]
+      }
+    },
+
+    "causes": {
+      "insulin_resistance": {
+        "weight": "critical",
+        "keywords": ["insulin resistance"]
+      },
+      "lifestyle_factors": {
+        "weight": "critical",
+        "keywords": ["obesity", "overweight", "physical inactivity", "poor diet"]
+      },
+      "genetic_predisposition": {
+        "weight": "important",
+        "keywords": ["genetic", "family history", "hereditary"]
+      }
+    },
+
+    "symptoms": {
+      "classic_hyperglycemia_symptoms": {
+        "weight": "critical",
+        "keywords": ["increased thirst", "frequent urination", "polyuria", "polydipsia"]
+      },
+      "fatigue_and_weight_changes": {
+        "weight": "important",
+        "keywords": ["fatigue", "tiredness", "weight loss"]
+      },
+      "asymptomatic_early": {
+        "weight": "supplementary",
+        "keywords": ["asymptomatic", "no symptoms initially"]
+      }
+    },
+
+    "diagnosis": {
+      "blood_glucose_testing": {
+        "weight": "critical",
+        "keywords": ["fasting glucose", "blood sugar test"]
+      },
+      "hba1c": {
+        "weight": "critical",
+        "keywords": ["hba1c", "glycated hemoglobin"]
+      }
+    },
+
+    "treatment": {
+      "lifestyle_modification": {
+        "weight": "critical",
+        "keywords": ["diet", "exercise", "weight loss"]
+      },
+      "oral_medications": {
+        "weight": "important",
+        "keywords": ["metformin", "oral hypoglycemic"]
+      },
+      "insulin_therapy": {
+        "weight": "supplementary",
+        "keywords": ["insulin injections", "insulin therapy"]
+      }
+    },
+
+    "complications": {
+      "cardiovascular_disease": {
+        "weight": "critical",
+        "keywords": ["heart disease", "stroke"]
+      },
+      "microvascular_damage": {
+        "weight": "important",
+        "keywords": ["neuropathy", "retinopathy", "nephropathy"]
+      }
+    },
+
+    "prevention": {
+      "weight_management": {
+        "weight": "critical",
+        "keywords": ["weight control", "healthy weight"]
+      },
+      "physical_activity": {
+        "weight": "important",
+        "keywords": ["regular exercise", "physical activity"]
+      }
+    }
+  },
+
+  "Hypertension (High Blood Pressure)": {
+    "definition": {
+      "persistent_elevation": {
+        "weight": "critical",
+        "keywords": ["persistent", "chronically elevated"]
+      },
+      "high_arterial_pressure": {
+        "weight": "critical",
+        "keywords": ["high blood pressure", "elevated blood pressure"]
+      }
+    },
+
+    "causes": {
+      "primary_hypertension": {
+        "weight": "critical",
+        "keywords": ["primary hypertension", "essential hypertension"]
+      },
+      "lifestyle_factors": {
+        "weight": "important",
+        "keywords": ["high salt", "obesity", "physical inactivity"]
+      },
+      "secondary_causes": {
+        "weight": "supplementary",
+        "keywords": ["kidney disease", "endocrine disorder"]
+      }
+    },
+
+    "symptoms": {
+      "asymptomatic_nature": {
+        "weight": "critical",
+        "keywords": ["asymptomatic", "silent"]
+      },
+      "severe_symptoms": {
+        "weight": "supplementary",
+        "keywords": ["headache", "dizziness", "vision problems"]
+      }
+    },
+
+    "diagnosis": {
+      "bp_measurement": {
+        "weight": "critical",
+        "keywords": ["blood pressure measurement", "bp reading"]
+      },
+      "repeat_readings": {
+        "weight": "important",
+        "keywords": ["multiple readings", "ambulatory monitoring"]
+      }
+    },
+
+    "treatment": {
+      "lifestyle_changes": {
+        "weight": "critical",
+        "keywords": ["diet", "exercise", "salt reduction"]
+      },
+      "antihypertensive_drugs": {
+        "weight": "important",
+        "keywords": ["ace inhibitors", "diuretics", "calcium channel blockers"]
+      }
+    },
+
+    "complications": {
+      "cardiovascular_events": {
+        "weight": "critical",
+        "keywords": ["heart attack", "stroke"]
+      },
+      "organ_damage": {
+        "weight": "important",
+        "keywords": ["kidney failure", "vision loss"]
+      }
+    },
+
+    "prevention": {
+      "healthy_lifestyle": {
+        "weight": "critical",
+        "keywords": ["healthy diet", "exercise"]
+      },
+      "early_screening": {
+        "weight": "important",
+        "keywords": ["regular checkups", "screening"]
+      }
+    }
+  },
+
+  "Urinary Tract Infection (UTI)": {
+    "definition": {
+      "urinary_system_infection": {
+        "weight": "critical",
+        "keywords": ["urinary tract infection", "infection of urinary system"]
+      }
+    },
+
+    "causes": {
+      "bacterial_entry": {
+        "weight": "critical",
+        "keywords": ["e coli", "bacteria", "bacterial infection"]
+      },
+      "risk_factors": {
+        "weight": "important",
+        "keywords": ["poor hygiene", "catheter", "urinary retention"]
+      }
+    },
+
+    "symptoms": {
+      "urinary_symptoms": {
+        "weight": "critical",
+        "keywords": ["burning urination", "painful urination", "dysuria"]
+      },
+      "urine_changes": {
+        "weight": "important",
+        "keywords": ["cloudy urine", "colored urine", "strong smell"]
+      },
+      "systemic_signs": {
+        "weight": "supplementary",
+        "keywords": ["fever", "flank pain"]
+      }
+    },
+
+    "diagnosis": {
+      "urine_analysis": {
+        "weight": "critical",
+        "keywords": ["urinalysis", "urine test"]
+      },
+      "urine_culture": {
+        "weight": "important",
+        "keywords": ["urine culture"]
+      }
+    },
+
+    "treatment": {
+      "antibiotics": {
+        "weight": "critical",
+        "keywords": ["antibiotics"]
+      },
+      "hydration": {
+        "weight": "important",
+        "keywords": ["fluids", "hydration"]
+      }
+    },
+
+    "complications": {
+      "upper_uti": {
+        "weight": "critical",
+        "keywords": ["pyelonephritis", "kidney infection"]
+      }
+    },
+
+    "prevention": {
+      "hygiene": {
+        "weight": "critical",
+        "keywords": ["proper hygiene", "cleanliness"]
+      },
+      "adequate_fluids": {
+        "weight": "important",
+        "keywords": ["drink water", "hydration"]
+      }
+    }
+  },
+  
+  "Pneumonia": {
+    "definition": {
+      "lung_infection": {
+        "weight": "critical",
+        "keywords": ["lung infection", "infection of lungs"]
+      },
+      "alveolar_inflammation": {
+        "weight": "important",
+        "keywords": ["alveoli", "inflammation", "fluid filled"]
+      }
+    },
+
+    "causes": {
+      "infectious_agents": {
+        "weight": "critical",
+        "keywords": ["bacteria", "virus", "fungal", "streptococcus"]
+      },
+      "risk_factors": {
+        "weight": "important",
+        "keywords": ["elderly", "weakened immunity", "smoking"]
+      }
+    },
+
+    "symptoms": {
+      "respiratory_symptoms": {
+        "weight": "critical",
+        "keywords": ["cough", "shortness of breath", "chest pain"]
+      },
+      "systemic_symptoms": {
+        "weight": "important",
+        "keywords": ["fever", "chills", "fatigue"]
+      }
+    },
+
+    "diagnosis": {
+      "clinical_assessment": {
+        "weight": "important",
+        "keywords": ["clinical examination", "physical exam"]
+      },
+      "chest_imaging": {
+        "weight": "critical",
+        "keywords": ["chest xray", "x ray", "ct scan"]
+      }
+    },
+
+    "treatment": {
+      "antimicrobial_therapy": {
+        "weight": "critical",
+        "keywords": ["antibiotics", "antivirals"]
+      },
+      "supportive_care": {
+        "weight": "important",
+        "keywords": ["oxygen", "hydration", "rest"]
+      }
+    },
+
+    "complications": {
+      "respiratory_failure": {
+        "weight": "critical",
+        "keywords": ["respiratory failure", "breathing failure"]
+      },
+      "sepsis": {
+        "weight": "important",
+        "keywords": ["sepsis", "blood infection"]
+      }
+    },
+
+    "prevention": {
+      "vaccination": {
+        "weight": "critical",
+        "keywords": ["vaccination", "vaccine"]
+      },
+      "hygiene": {
+        "weight": "important",
+        "keywords": ["hand washing", "hygiene"]
+      }
+    }
+  },
+
+  "Stroke (Cerebrovascular Accident)": {
+    "definition": {
+      "brain_blood_flow_interruption": {
+        "weight": "critical",
+        "keywords": ["interrupted blood flow", "reduced blood supply"]
+      },
+      "brain_injury": {
+        "weight": "important",
+        "keywords": ["brain damage", "neuronal injury"]
+      }
+    },
+
+    "causes": {
+      "ischemic_stroke": {
+        "weight": "critical",
+        "keywords": ["clot", "thrombosis", "embolism"]
+      },
+      "hemorrhagic_stroke": {
+        "weight": "critical",
+        "keywords": ["bleeding", "ruptured vessel"]
+      },
+      "risk_factors": {
+        "weight": "important",
+        "keywords": ["hypertension", "atrial fibrillation", "diabetes"]
+      }
+    },
+
+    "symptoms": {
+      "focal_neurological_deficit": {
+        "weight": "critical",
+        "keywords": ["weakness", "paralysis", "facial droop"]
+      },
+      "speech_and_vision": {
+        "weight": "important",
+        "keywords": ["speech difficulty", "vision loss"]
+      }
+    },
+
+    "diagnosis": {
+      "neuroimaging": {
+        "weight": "critical",
+        "keywords": ["ct scan", "mri"]
+      }
+    },
+
+    "treatment": {
+      "reperfusion_therapy": {
+        "weight": "critical",
+        "keywords": ["thrombolysis", "clot removal"]
+      },
+      "supportive_management": {
+        "weight": "important",
+        "keywords": ["blood pressure control", "rehabilitation"]
+      }
+    },
+
+    "complications": {
+      "long_term_disability": {
+        "weight": "critical",
+        "keywords": ["disability", "paralysis"]
+      },
+      "cognitive_impairment": {
+        "weight": "important",
+        "keywords": ["memory loss", "cognitive problems"]
+      }
+    },
+
+    "prevention": {
+      "risk_factor_control": {
+        "weight": "critical",
+        "keywords": ["blood pressure control", "diabetes control"]
+      },
+      "anticoagulation": {
+        "weight": "important",
+        "keywords": ["blood thinners", "anticoagulants"]
+      }
+    }
+  },
+
+  "Chronic Obstructive Pulmonary Disease (COPD)": {
+    "definition": {
+      "chronic_airflow_limitation": {
+        "weight": "critical",
+        "keywords": ["chronic airflow limitation", "persistent airflow obstruction"]
+      },
+      "progressive_disease": {
+        "weight": "important",
+        "keywords": ["progressive", "worsens over time"]
+      }
+    },
+
+    "causes": {
+      "smoking": {
+        "weight": "critical",
+        "keywords": ["smoking", "tobacco"]
+      },
+      "environmental_exposure": {
+        "weight": "important",
+        "keywords": ["air pollution", "occupational dust"]
+      }
+    },
+
+    "symptoms": {
+      "chronic_respiratory_symptoms": {
+        "weight": "critical",
+        "keywords": ["chronic cough", "sputum", "shortness of breath"]
+      },
+      "exacerbations": {
+        "weight": "important",
+        "keywords": ["worsening symptoms", "flare ups"]
+      }
+    },
+
+    "diagnosis": {
+      "spirometry": {
+        "weight": "critical",
+        "keywords": ["spirometry", "lung function test"]
+      }
+    },
+
+    "treatment": {
+      "bronchodilators": {
+        "weight": "critical",
+        "keywords": ["bronchodilators", "inhalers"]
+      },
+      "smoking_cessation": {
+        "weight": "important",
+        "keywords": ["quit smoking", "smoking cessation"]
+      }
+    },
+
+    "complications": {
+      "respiratory_failure": {
+        "weight": "critical",
+        "keywords": ["respiratory failure"]
+      },
+      "pulmonary_hypertension": {
+        "weight": "important",
+        "keywords": ["pulmonary hypertension"]
+      }
+    },
+
+    "prevention": {
+      "avoid_smoking": {
+        "weight": "critical",
+        "keywords": ["avoid smoking", "no tobacco"]
+      },
+      "reduce_exposure": {
+        "weight": "important",
+        "keywords": ["reduce pollution", "protective equipment"]
+      }
+    }
+  }
+  ,
+  "Gastroesophageal Reflux Disease (GERD)": {
+    "definition": {
+      "acid_reflux": {
+        "weight": "critical",
+        "keywords": ["acid reflux", "stomach acid backflow"]
+      },
+      "esophageal_irritation": {
+        "weight": "important",
+        "keywords": ["esophagus irritation", "esophagitis"]
+      }
+    },
+
+    "causes": {
+      "les_dysfunction": {
+        "weight": "critical",
+        "keywords": ["lower esophageal sphincter", "les weakness"]
+      },
+      "risk_factors": {
+        "weight": "important",
+        "keywords": ["obesity", "pregnancy", "hiatal hernia"]
+      }
+    },
+
+    "symptoms": {
+      "typical_symptoms": {
+        "weight": "critical",
+        "keywords": ["heartburn", "acid regurgitation"]
+      },
+      "atypical_symptoms": {
+        "weight": "important",
+        "keywords": ["chronic cough", "hoarseness"]
+      }
+    },
+
+    "diagnosis": {
+      "clinical_response": {
+        "weight": "important",
+        "keywords": ["response to ppi", "acid suppression"]
+      },
+      "endoscopy": {
+        "weight": "critical",
+        "keywords": ["endoscopy", "esophageal examination"]
+      }
+    },
+
+    "treatment": {
+      "acid_suppression": {
+        "weight": "critical",
+        "keywords": ["proton pump inhibitors", "h2 blockers"]
+      },
+      "lifestyle_modification": {
+        "weight": "important",
+        "keywords": ["diet changes", "weight loss", "avoid late meals"]
+      }
+    },
+
+    "complications": {
+      "esophageal_damage": {
+        "weight": "critical",
+        "keywords": ["esophagitis", "stricture"]
+      },
+      "barretts_esophagus": {
+        "weight": "important",
+        "keywords": ["barretts", "precancerous"]
+      }
+    },
+
+    "prevention": {
+      "dietary_control": {
+        "weight": "critical",
+        "keywords": ["avoid trigger foods", "small meals"]
+      },
+      "postural_measures": {
+        "weight": "important",
+        "keywords": ["elevate head", "upright position"]
+      }
+    }
+  },
+
+  "Migraine": {
+    "definition": {
+      "neurological_headache": {
+        "weight": "critical",
+        "keywords": ["neurological disorder", "recurrent headache"]
+      },
+      "neurovascular_dysfunction": {
+        "weight": "important",
+        "keywords": ["neurovascular", "abnormal brain activity"]
+      }
+    },
+
+    "causes": {
+      "genetic_predisposition": {
+        "weight": "important",
+        "keywords": ["genetic", "family history"]
+      },
+      "triggers": {
+        "weight": "critical",
+        "keywords": ["stress", "hormonal changes", "certain foods", "sleep disturbance"]
+      }
+    },
+
+    "symptoms": {
+      "headache_features": {
+        "weight": "critical",
+        "keywords": ["throbbing headache", "one sided pain"]
+      },
+      "associated_symptoms": {
+        "weight": "important",
+        "keywords": ["nausea", "vomiting", "light sensitivity"]
+      }
+    },
+
+    "diagnosis": {
+      "clinical_history": {
+        "weight": "critical",
+        "keywords": ["clinical diagnosis", "headache pattern"]
+      }
+    },
+
+    "treatment": {
+      "acute_management": {
+        "weight": "critical",
+        "keywords": ["triptans", "nsaids"]
+      },
+      "preventive_therapy": {
+        "weight": "important",
+        "keywords": ["beta blockers", "preventive medications"]
+      }
+    },
+
+    "complications": {
+      "chronic_migraine": {
+        "weight": "important",
+        "keywords": ["chronic migraine", "frequent attacks"]
+      },
+      "medication_overuse": {
+        "weight": "critical",
+        "keywords": ["medication overuse headache"]
+      }
+    },
+
+    "prevention": {
+      "trigger_avoidance": {
+        "weight": "critical",
+        "keywords": ["avoid triggers", "regular sleep"]
+      },
+      "lifestyle_regulation": {
+        "weight": "important",
+        "keywords": ["stress management", "hydration"]
+      }
+    }
+  },
+
+  "Osteoarthritis": {
+    "definition": {
+      "degenerative_joint_disease": {
+        "weight": "critical",
+        "keywords": ["degenerative joint disease", "cartilage breakdown"]
+      },
+      "joint_wear": {
+        "weight": "important",
+        "keywords": ["wear and tear", "aging joints"]
+      }
+    },
+
+    "causes": {
+      "mechanical_stress": {
+        "weight": "critical",
+        "keywords": ["wear and tear", "joint stress"]
+      },
+      "risk_factors": {
+        "weight": "important",
+        "keywords": ["aging", "obesity", "joint injury"]
+      }
+    },
+
+    "symptoms": {
+      "joint_pain": {
+        "weight": "critical",
+        "keywords": ["joint pain", "pain with movement"]
+      },
+      "stiffness": {
+        "weight": "important",
+        "keywords": ["morning stiffness", "reduced mobility"]
+      }
+    },
+
+    "diagnosis": {
+      "clinical_assessment": {
+        "weight": "important",
+        "keywords": ["clinical examination", "physical exam"]
+      },
+      "imaging": {
+        "weight": "critical",
+        "keywords": ["x ray", "joint space narrowing"]
+      }
+    },
+
+    "treatment": {
+      "pain_management": {
+        "weight": "critical",
+        "keywords": ["analgesics", "pain relief"]
+      },
+      "physical_therapy": {
+        "weight": "important",
+        "keywords": ["exercise", "physiotherapy"]
+      }
+    },
+
+    "complications": {
+      "functional_disability": {
+        "weight": "critical",
+        "keywords": ["disability", "loss of function"]
+      }
+    },
+
+    "prevention": {
+      "weight_control": {
+        "weight": "critical",
+        "keywords": ["weight management", "healthy weight"]
+      },
+      "joint_protection": {
+        "weight": "important",
+        "keywords": ["avoid injury", "low impact exercise"]
+      }
+    }
+  },
+  
+  "Parkinson’s Disease": {
+    "definition": {
+      "dopaminergic_neuron_loss": {
+        "weight": "critical",
+        "keywords": ["loss of dopaminergic neurons", "substantia nigra damage"]
+      },
+      "neurodegenerative_disorder": {
+        "weight": "important",
+        "keywords": ["neurodegenerative", "progressive disorder"]
+      }
+    },
+
+    "causes": {
+      "dopamine_deficiency": {
+        "weight": "critical",
+        "keywords": ["dopamine deficiency", "dopamine loss"]
+      },
+      "genetic_environmental_factors": {
+        "weight": "important",
+        "keywords": ["genetic factors", "environmental exposure"]
+      }
+    },
+
+    "symptoms": {
+      "motor_symptoms": {
+        "weight": "critical",
+        "keywords": ["tremor", "bradykinesia", "rigidity"]
+      },
+      "non_motor_symptoms": {
+        "weight": "important",
+        "keywords": ["depression", "sleep disturbance", "autonomic dysfunction"]
+      }
+    },
+
+    "diagnosis": {
+      "clinical_features": {
+        "weight": "critical",
+        "keywords": ["clinical diagnosis", "motor symptoms"]
+      },
+      "dopaminergic_response": {
+        "weight": "important",
+        "keywords": ["levodopa response", "dopamine therapy response"]
+      }
+    },
+
+    "treatment": {
+      "dopamine_replacement": {
+        "weight": "critical",
+        "keywords": ["levodopa", "dopamine agonists"]
+      },
+      "surgical_intervention": {
+        "weight": "important",
+        "keywords": ["deep brain stimulation"]
+      }
+    },
+
+    "complications": {
+      "motor_fluctuations": {
+        "weight": "critical",
+        "keywords": ["motor fluctuations", "wearing off"]
+      },
+      "cognitive_decline": {
+        "weight": "important",
+        "keywords": ["dementia", "cognitive impairment"]
+      }
+    },
+
+    "prevention": {
+      "no_known_prevention": {
+        "weight": "critical",
+        "keywords": ["no known prevention"]
+      }
+    }
+  },
+
+  "Depression (Major Depressive Disorder)": {
+    "definition": {
+      "persistent_low_mood": {
+        "weight": "critical",
+        "keywords": ["persistent sadness", "low mood"]
+      },
+      "functional_impairment": {
+        "weight": "important",
+        "keywords": ["loss of interest", "daily functioning"]
+      }
+    },
+
+    "causes": {
+      "neurochemical_imbalance": {
+        "weight": "critical",
+        "keywords": ["serotonin imbalance", "neurotransmitter imbalance"]
+      },
+      "psychosocial_factors": {
+        "weight": "important",
+        "keywords": ["stress", "trauma", "life events"]
+      }
+    },
+
+    "symptoms": {
+      "emotional_symptoms": {
+        "weight": "critical",
+        "keywords": ["sadness", "hopelessness", "worthlessness"]
+      },
+      "physical_symptoms": {
+        "weight": "important",
+        "keywords": ["fatigue", "sleep disturbance", "appetite changes"]
+      }
+    },
+
+    "diagnosis": {
+      "clinical_criteria": {
+        "weight": "critical",
+        "keywords": ["diagnostic criteria", "symptoms for two weeks"]
+      }
+    },
+
+    "treatment": {
+      "psychotherapy": {
+        "weight": "important",
+        "keywords": ["cognitive behavioral therapy", "psychotherapy"]
+      },
+      "antidepressant_medication": {
+        "weight": "critical",
+        "keywords": ["antidepressants", "ssri"]
+      }
+    },
+
+    "complications": {
+      "suicide_risk": {
+        "weight": "critical",
+        "keywords": ["suicidal thoughts", "self harm"]
+      },
+      "substance_abuse": {
+        "weight": "important",
+        "keywords": ["substance abuse", "alcohol dependence"]
+      }
+    },
+
+    "prevention": {
+      "early_intervention": {
+        "weight": "critical",
+        "keywords": ["early treatment", "mental health support"]
+      }
+    }
+  },
+
+  "Anxiety Disorder (Generalized Anxiety Disorder)": {
+    "definition": {
+      "excessive_worry": {
+        "weight": "critical",
+        "keywords": ["excessive worry", "persistent anxiety"]
+      },
+      "autonomic_activation": {
+        "weight": "important",
+        "keywords": ["autonomic arousal", "nervous system activation"]
+      }
+    },
+
+    "causes": {
+      "brain_chemistry": {
+        "weight": "critical",
+        "keywords": ["brain chemistry imbalance", "neurotransmitters"]
+      },
+      "stress_triggers": {
+        "weight": "important",
+        "keywords": ["chronic stress", "trauma"]
+      }
+    },
+
+    "symptoms": {
+      "psychological_symptoms": {
+        "weight": "critical",
+        "keywords": ["constant worry", "fear", "restlessness"]
+      },
+      "physical_symptoms": {
+        "weight": "important",
+        "keywords": ["muscle tension", "palpitations", "sweating"]
+      }
+    },
+
+    "diagnosis": {
+      "duration_criteria": {
+        "weight": "critical",
+        "keywords": ["six months", "persistent symptoms"]
+      }
+    },
+
+    "treatment": {
+      "cognitive_therapy": {
+        "weight": "critical",
+        "keywords": ["cognitive behavioral therapy", "cbt"]
+      },
+      "pharmacotherapy": {
+        "weight": "important",
+        "keywords": ["ssri", "anti anxiety medication"]
+      }
+    },
+
+    "complications": {
+      "functional_impairment": {
+        "weight": "critical",
+        "keywords": ["work impairment", "social dysfunction"]
+      },
+      "comorbid_depression": {
+        "weight": "important",
+        "keywords": ["depression", "mood disorder"]
+      }
+    },
+
+    "prevention": {
+      "stress_management": {
+        "weight": "critical",
+        "keywords": ["stress management", "coping strategies"]
+      }
+    }
+  },
+  
+  "Anemia": {
+    "definition": {
+      "reduced_hemoglobin": {
+        "weight": "critical",
+        "keywords": ["low hemoglobin", "reduced hemoglobin"]
+      },
+      "reduced_oxygen_delivery": {
+        "weight": "important",
+        "keywords": ["reduced oxygen delivery", "poor oxygen transport"]
+      }
+    },
+
+    "causes": {
+      "iron_deficiency": {
+        "weight": "critical",
+        "keywords": ["iron deficiency", "low iron"]
+      },
+      "blood_loss": {
+        "weight": "important",
+        "keywords": ["blood loss", "bleeding"]
+      },
+      "bone_marrow_disorders": {
+        "weight": "supplementary",
+        "keywords": ["bone marrow disorder", "aplastic anemia"]
+      }
+    },
+
+    "symptoms": {
+      "fatigue_weakness": {
+        "weight": "critical",
+        "keywords": ["fatigue", "weakness", "tiredness"]
+      },
+      "pallor_dyspnea": {
+        "weight": "important",
+        "keywords": ["pallor", "shortness of breath", "dyspnea"]
+      }
+    },
+
+    "diagnosis": {
+      "low_hemoglobin_level": {
+        "weight": "critical",
+        "keywords": ["low hemoglobin", "cbc"]
+      }
+    },
+
+    "treatment": {
+      "iron_supplementation": {
+        "weight": "critical",
+        "keywords": ["iron supplementation", "iron tablets"]
+      },
+      "treat_underlying_cause": {
+        "weight": "important",
+        "keywords": ["treat cause", "address bleeding"]
+      }
+    },
+
+    "complications": {
+      "cardiac_strain": {
+        "weight": "important",
+        "keywords": ["heart strain", "cardiac stress"]
+      }
+    },
+
+    "prevention": {
+      "adequate_nutrition": {
+        "weight": "critical",
+        "keywords": ["balanced diet", "iron rich diet"]
+      }
+    }
+  },
+
+  "Glaucoma": {
+    "definition": {
+      "optic_nerve_damage": {
+        "weight": "critical",
+        "keywords": ["optic nerve damage", "optic neuropathy"]
+      },
+      "raised_intraocular_pressure": {
+        "weight": "important",
+        "keywords": ["increased intraocular pressure", "raised eye pressure"]
+      }
+    },
+
+    "causes": {
+      "impaired_aqueous_drainage": {
+        "weight": "critical",
+        "keywords": ["impaired drainage", "aqueous humor buildup"]
+      },
+      "genetic_risk": {
+        "weight": "important",
+        "keywords": ["family history", "genetic risk"]
+      }
+    },
+
+    "symptoms": {
+      "peripheral_vision_loss": {
+        "weight": "critical",
+        "keywords": ["peripheral vision loss", "tunnel vision"]
+      },
+      "eye_pain_visual_disturbance": {
+        "weight": "important",
+        "keywords": ["eye pain", "blurred vision", "halos"]
+      }
+    },
+
+    "diagnosis": {
+      "intraocular_pressure_measurement": {
+        "weight": "critical",
+        "keywords": ["tonometry", "eye pressure measurement"]
+      },
+      "visual_field_testing": {
+        "weight": "important",
+        "keywords": ["visual field test", "perimetry"]
+      }
+    },
+
+    "treatment": {
+      "pressure_lowering_therapy": {
+        "weight": "critical",
+        "keywords": ["eye drops", "pressure lowering"]
+      },
+      "surgical_intervention": {
+        "weight": "important",
+        "keywords": ["laser therapy", "glaucoma surgery"]
+      }
+    },
+
+    "complications": {
+      "irreversible_blindness": {
+        "weight": "critical",
+        "keywords": ["blindness", "permanent vision loss"]
+      }
+    },
+
+    "prevention": {
+      "regular_eye_exams": {
+        "weight": "critical",
+        "keywords": ["regular eye checkup", "screening"]
+      }
+    }
+  },
+
+  "Hearing Loss": {
+    "definition": {
+      "reduced_hearing_ability": {
+        "weight": "critical",
+        "keywords": ["hearing loss", "reduced hearing"]
+      },
+      "auditory_system_damage": {
+        "weight": "important",
+        "keywords": ["auditory system damage", "inner ear damage"]
+      }
+    },
+
+    "causes": {
+      "noise_exposure": {
+        "weight": "critical",
+        "keywords": ["loud noise", "noise exposure"]
+      },
+      "aging_presbycusis": {
+        "weight": "important",
+        "keywords": ["aging", "presbycusis"]
+      },
+      "ototoxic_drugs": {
+        "weight": "supplementary",
+        "keywords": ["ototoxic drugs", "drug induced hearing loss"]
+      }
+    },
+
+    "symptoms": {
+      "difficulty_hearing_speech": {
+        "weight": "critical",
+        "keywords": ["difficulty hearing", "speech understanding problem"]
+      },
+      "tinnitus": {
+        "weight": "important",
+        "keywords": ["ringing in ears", "tinnitus"]
+      }
+    },
+
+    "diagnosis": {
+      "audiometry": {
+        "weight": "critical",
+        "keywords": ["audiometry", "hearing test"]
+      }
+    },
+
+    "treatment": {
+      "hearing_aids": {
+        "weight": "critical",
+        "keywords": ["hearing aids"]
+      },
+      "cochlear_implants": {
+        "weight": "important",
+        "keywords": ["cochlear implant"]
+      }
+    },
+
+    "complications": {
+      "social_isolation": {
+        "weight": "important",
+        "keywords": ["social isolation", "communication difficulty"]
+      }
+    },
+
+    "prevention": {
+      "noise_protection": {
+        "weight": "critical",
+        "keywords": ["hearing protection", "avoid loud noise"]
+      }
+    }
+  },
+
+  "Sarcoidosis": {
+    "definition": {
+      "granuloma_formation": {
+        "weight": "critical",
+        "keywords": ["granulomas", "noncaseating granulomas"]
+      },
+      "systemic_inflammatory_disease": {
+        "weight": "important",
+        "keywords": ["systemic inflammatory disease", "multi organ involvement"]
+      }
+    },
+
+    "causes": {
+      "immune_dysregulation": {
+        "weight": "critical",
+        "keywords": ["immune response", "immune dysregulation"]
+      },
+      "genetic_susceptibility": {
+        "weight": "important",
+        "keywords": ["genetic susceptibility", "family history"]
+      },
+      "environmental_triggers": {
+        "weight": "supplementary",
+        "keywords": ["environmental trigger", "infectious trigger"]
+      }
+    },
+
+    "symptoms": {
+      "pulmonary_symptoms": {
+        "weight": "critical",
+        "keywords": ["cough", "shortness of breath", "dyspnea"]
+      },
+      "systemic_symptoms": {
+        "weight": "important",
+        "keywords": ["fatigue", "weight loss", "fever"]
+      }
+    },
+
+    "diagnosis": {
+      "imaging_and_biopsy": {
+        "weight": "critical",
+        "keywords": ["chest xray", "ct scan", "biopsy"]
+      }
+    },
+
+    "treatment": {
+      "corticosteroid_therapy": {
+        "weight": "critical",
+        "keywords": ["corticosteroids", "steroids"]
+      },
+      "immunosuppressive_agents": {
+        "weight": "important",
+        "keywords": ["immunosuppressive drugs"]
+      }
+    },
+
+    "complications": {
+      "pulmonary_fibrosis": {
+        "weight": "critical",
+        "keywords": ["pulmonary fibrosis", "lung scarring"]
+      },
+      "cardiac_involvement": {
+        "weight": "important",
+        "keywords": ["cardiac sarcoidosis", "heart involvement"]
+      }
+    },
+
+    "prevention": {
+      "no_known_prevention": {
+        "weight": "critical",
+        "keywords": ["no known prevention"]
+      }
+    }
+  },
+
+  "Q Fever": {
+    "definition": {
+      "zoonotic_bacterial_infection": {
+        "weight": "critical",
+        "keywords": ["zoonotic infection", "bacterial infection"]
+      },
+      "coxiella_burnetii": {
+        "weight": "important",
+        "keywords": ["coxiella burnetii"]
+      }
+    },
+
+    "causes": {
+      "animal_aerosol_exposure": {
+        "weight": "critical",
+        "keywords": ["inhalation", "animal aerosols", "livestock exposure"]
+      }
+    },
+
+    "symptoms": {
+      "flu_like_symptoms": {
+        "weight": "critical",
+        "keywords": ["fever", "headache", "muscle pain"]
+      },
+      "pneumonia_hepatitis": {
+        "weight": "important",
+        "keywords": ["pneumonia", "hepatitis"]
+      }
+    },
+
+    "diagnosis": {
+      "serologic_testing": {
+        "weight": "critical",
+        "keywords": ["serology", "antibody testing"]
+      }
+    },
+
+    "treatment": {
+      "doxycycline_therapy": {
+        "weight": "critical",
+        "keywords": ["doxycycline", "antibiotics"]
+      }
+    },
+
+    "complications": {
+      "chronic_endocarditis": {
+        "weight": "critical",
+        "keywords": ["endocarditis", "chronic q fever"]
+      }
+    },
+
+    "prevention": {
+      "occupational_precautions": {
+        "weight": "critical",
+        "keywords": ["protective equipment", "avoid animal exposure"]
+      }
+    }
+  },
+
+  "Typhoid Fever": {
+    "definition": {
+      "systemic_bacterial_infection": {
+        "weight": "critical",
+        "keywords": ["systemic infection", "bacterial infection"]
+      },
+      "salmonella_typhi": {
+        "weight": "important",
+        "keywords": ["salmonella typhi"]
+      }
+    },
+
+    "causes": {
+      "contaminated_food_water": {
+        "weight": "critical",
+        "keywords": ["contaminated food", "contaminated water"]
+      },
+      "poor_sanitation": {
+        "weight": "important",
+        "keywords": ["poor sanitation", "unsafe hygiene"]
+      }
+    },
+
+    "symptoms": {
+      "prolonged_fever": {
+        "weight": "critical",
+        "keywords": ["prolonged fever", "high fever"]
+      },
+      "gastrointestinal_symptoms": {
+        "weight": "important",
+        "keywords": ["abdominal pain", "diarrhea", "constipation"]
+      }
+    },
+
+    "diagnosis": {
+      "blood_culture": {
+        "weight": "critical",
+        "keywords": ["blood culture"]
+      }
+    },
+
+    "treatment": {
+      "antibiotic_therapy": {
+        "weight": "critical",
+        "keywords": ["antibiotics"]
+      },
+      "supportive_care": {
+        "weight": "important",
+        "keywords": ["hydration", "supportive care"]
+      }
+    },
+
+    "complications": {
+      "intestinal_perforation": {
+        "weight": "critical",
+        "keywords": ["intestinal perforation", "bowel perforation"]
+      },
+      "sepsis": {
+        "weight": "important",
+        "keywords": ["sepsis"]
+      }
+    },
+
+    "prevention": {
+      "vaccination": {
+        "weight": "critical",
+        "keywords": ["typhoid vaccine", "vaccination"]
+      },
+      "food_water_safety": {
+        "weight": "important",
+        "keywords": ["safe food", "clean water"]
+      }
+    }
+  }
+  ,
+  "Gastritis": {
+    "definition": {
+      "gastric_mucosal_inflammation": {
+        "weight": "critical",
+        "keywords": ["gastric mucosa", "stomach lining inflammation", "gastritis"]
+      }
+    },
+
+    "causes": {
+      "h_pylori_infection": {
+        "weight": "critical",
+        "keywords": ["helicobacter pylori", "h pylori infection"]
+      },
+      "nsaid_use": {
+        "weight": "important",
+        "keywords": ["nsaids", "painkillers", "aspirin"]
+      },
+      "alcohol_use": {
+        "weight": "supplementary",
+        "keywords": ["alcohol", "excessive drinking"]
+      }
+    },
+
+    "symptoms": {
+      "epigastric_pain": {
+        "weight": "critical",
+        "keywords": ["epigastric pain", "upper abdominal pain"]
+      },
+      "nausea_vomiting": {
+        "weight": "important",
+        "keywords": ["nausea", "vomiting"]
+      }
+    },
+
+    "diagnosis": {
+      "endoscopy": {
+        "weight": "critical",
+        "keywords": ["endoscopy", "biopsy"]
+      }
+    },
+
+    "treatment": {
+      "acid_suppression": {
+        "weight": "critical",
+        "keywords": ["proton pump inhibitors", "ppis", "acid suppression"]
+      },
+      "h_pylori_eradication": {
+        "weight": "important",
+        "keywords": ["antibiotics", "h pylori treatment"]
+      }
+    },
+
+    "complications": {
+      "peptic_ulcer": {
+        "weight": "critical",
+        "keywords": ["peptic ulcer", "ulcer disease"]
+      }
+    },
+
+    "prevention": {
+      "avoid_nsaids_alcohol": {
+        "weight": "critical",
+        "keywords": ["avoid nsaids", "limit alcohol"]
+      }
+    }
+  },
+
+  "Vasculitis": {
+    "definition": {
+      "blood_vessel_inflammation": {
+        "weight": "critical",
+        "keywords": ["blood vessel inflammation", "vasculitis"]
+      }
+    },
+
+    "causes": {
+      "immune_mediated_damage": {
+        "weight": "critical",
+        "keywords": ["autoimmune", "immune mediated"]
+      }
+    },
+
+    "symptoms": {
+      "systemic_symptoms": {
+        "weight": "important",
+        "keywords": ["fever", "fatigue", "weight loss"]
+      },
+      "organ_damage": {
+        "weight": "critical",
+        "keywords": ["organ damage", "neuropathy", "skin rash"]
+      }
+    },
+
+    "diagnosis": {
+      "biopsy_and_blood_tests": {
+        "weight": "critical",
+        "keywords": ["biopsy", "blood tests", "esr"]
+      }
+    },
+
+    "treatment": {
+      "immunosuppressive_therapy": {
+        "weight": "critical",
+        "keywords": ["corticosteroids", "immunosuppressants"]
+      }
+    },
+
+    "complications": {
+      "organ_failure": {
+        "weight": "critical",
+        "keywords": ["organ failure", "thrombosis"]
+      }
+    },
+
+    "prevention": {
+      "early_detection": {
+        "weight": "critical",
+        "keywords": ["early diagnosis", "monitoring"]
+      }
+    }
+  },
+
+  "Chronic Diarrhea": {
+    "definition": {
+      "prolonged_loose_stools": {
+        "weight": "critical",
+        "keywords": ["chronic diarrhea", "loose stools", "more than four weeks"]
+      }
+    },
+
+    "causes": {
+      "malabsorption_or_ibd": {
+        "weight": "critical",
+        "keywords": ["malabsorption", "inflammatory bowel disease"]
+      },
+      "medication_effects": {
+        "weight": "important",
+        "keywords": ["medication side effects"]
+      }
+    },
+
+    "symptoms": {
+      "frequent_loose_stools": {
+        "weight": "critical",
+        "keywords": ["frequent stools", "watery stools"]
+      },
+      "weight_loss_fatigue": {
+        "weight": "important",
+        "keywords": ["weight loss", "fatigue"]
+      }
+    },
+
+    "diagnosis": {
+      "stool_and_blood_tests": {
+        "weight": "critical",
+        "keywords": ["stool tests", "blood tests"]
+      }
+    },
+
+    "treatment": {
+      "cause_specific_management": {
+        "weight": "critical",
+        "keywords": ["treat underlying cause", "diet modification"]
+      }
+    },
+
+    "complications": {
+      "dehydration": {
+        "weight": "critical",
+        "keywords": ["dehydration", "electrolyte imbalance"]
+      }
+    },
+
+    "prevention": {
+      "hygiene_and_safe_food": {
+        "weight": "important",
+        "keywords": ["safe food", "hygiene"]
+      }
+    }
+  },
+
+  "Hearing Loss": {
+    "definition": {
+      "auditory_impairment": {
+        "weight": "critical",
+        "keywords": ["hearing loss", "reduced hearing"]
+      }
+    },
+
+    "causes": {
+      "noise_or_aging": {
+        "weight": "critical",
+        "keywords": ["noise exposure", "aging"]
+      }
+    },
+
+    "symptoms": {
+      "difficulty_hearing_speech": {
+        "weight": "critical",
+        "keywords": ["difficulty hearing", "muffled sounds"]
+      }
+    },
+
+    "diagnosis": {
+      "audiometry": {
+        "weight": "critical",
+        "keywords": ["hearing test", "audiometry"]
+      }
+    },
+
+    "treatment": {
+      "hearing_devices": {
+        "weight": "critical",
+        "keywords": ["hearing aids", "cochlear implant"]
+      }
+    },
+
+    "complications": {
+      "social_isolation": {
+        "weight": "important",
+        "keywords": ["social isolation", "communication problems"]
+      }
+    },
+
+    "prevention": {
+      "noise_protection": {
+        "weight": "critical",
+        "keywords": ["hearing protection", "avoid loud noise"]
+      }
+    }
+  },
+
+  "Glaucoma": {
+    "definition": {
+      "optic_nerve_damage": {
+        "weight": "critical",
+        "keywords": ["optic nerve damage", "glaucoma"]
+      }
+    },
+
+    "causes": {
+      "raised_intraocular_pressure": {
+        "weight": "critical",
+        "keywords": ["increased intraocular pressure"]
+      }
+    },
+
+    "symptoms": {
+      "peripheral_vision_loss": {
+        "weight": "critical",
+        "keywords": ["peripheral vision loss", "tunnel vision"]
+      }
+    },
+
+    "diagnosis": {
+      "eye_pressure_and_field_tests": {
+        "weight": "critical",
+        "keywords": ["tonometry", "visual field test"]
+      }
+    },
+
+    "treatment": {
+      "pressure_lowering_therapy": {
+        "weight": "critical",
+        "keywords": ["eye drops", "laser therapy", "surgery"]
+      }
+    },
+
+    "complications": {
+      "blindness": {
+        "weight": "critical",
+        "keywords": ["blindness", "vision loss"]
+      }
+    },
+
+    "prevention": {
+      "regular_eye_exams": {
+        "weight": "critical",
+        "keywords": ["regular eye exams", "early detection"]
+      }
+    }
+  }
+}
+
+
+
+
+
+
+

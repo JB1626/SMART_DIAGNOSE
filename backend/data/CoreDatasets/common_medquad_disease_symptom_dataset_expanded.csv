@@ -1,0 +1,376 @@
+symptom_text,disease
+I feel sounds are muffled,Hearing Loss
+I experience shortness of breath with cough,Pneumonia
+I have a long-term cough with mucus,COPD
+I feel abdominal pain and fever,Typhoid Fever
+I notice throbbing headaches,Hypertension
+I have difficulty concentrating,Depression
+I have trouble speaking clearly,Stroke
+I feel shaking in my fingers,Parkinson's Disease
+I feel tense and on edge,Anxiety Disorder
+I feel weakness in my legs,Multiple Sclerosis
+I experience tingling in feet,Diabetes
+I feel cold and shivery with fever,Pneumonia
+I feel constant worry,Anxiety Disorder
+I experience mild chest discomfort,Hypertension
+I experience changes in sleep,Depression
+I experience loss of pleasure,Depression
+"I have wheezing and tightness in my chest, especially at night",Asthma
+I experience frequent infections,Diabetes
+I experience sudden fever,Q Fever
+I have headache with dizziness,Migraine
+I feel short of breath and tired easily,Asthma
+I experience acid reflux,GERD
+I experience chest pain and anxiety,Heart Attack
+I experience frequent urination at night,Diabetes
+I feel pain in my hips,Osteoarthritis
+My eyes feel gritty,Dry Eye Syndrome
+I experience stomach discomfort,Typhoid Fever
+I experience buzzing in my ears,Hearing Loss
+I experience gradual vision loss,Glaucoma
+I feel pain in joints,Vasculitis
+I have difficulty breathing in cold air,COPD
+I have trouble with balance,Parkinson's Disease
+I feel breathless while resting,Pneumonia
+I have muscle pain and fever,Vasculitis
+I feel eye strain and pain,Glaucoma
+I experience poor coordination,Parkinson's Disease
+I have chest tightness and nausea,Heart Attack
+I feel breathless climbing a few steps,COPD
+I have eye discomfort with headache,Glaucoma
+I feel hearing loss in one ear,Hearing Loss
+I have difficulty concentrating,Anemia
+I feel joint pain worsening with use,Osteoarthritis
+"I have fever, cough, and difficulty breathing",Pneumonia
+I experience stomach upset and diarrhea,Diarrhea
+I experience shaking at rest,Parkinson's Disease
+I have difficulty walking,Multiple Sclerosis
+I have severe headache with nausea,Migraine
+I feel dizzy during stress,Hypertension
+I feel breathless in cold weather,Asthma
+I often feel headaches and dizziness,Hypertension
+I feel low energy levels,Diabetes
+I feel eye discomfort after reading,Dry Eye Syndrome
+I lose interest in activities,Depression
+I feel tired with diarrhea,Diarrhea
+I experience stomach pain with vomiting,Gastritis
+I feel shortness of breath,Sarcoidosis
+I have head pain with vomiting,Migraine
+My chest feels tight and I struggle to breathe during exercise,Asthma
+I experience bloating with chest burn,GERD
+I feel numbness in my face and arm,Stroke
+I experience double vision,Multiple Sclerosis
+I feel down for weeks,Depression
+I experience sudden confusion,Stroke
+I feel pressure in my head,Hypertension
+I have fever and body pain,Q Fever
+I feel pain spreading to my shoulder,Heart Attack
+I feel exhausted easily,Anemia
+I notice difficulty seeing at night,Glaucoma
+I feel soreness in my stomach,Gastritis
+I experience sudden blurred vision,Stroke
+I feel headache worsened by sound,Migraine
+I experience burning pain in my stomach,Gastritis
+I feel chest discomfort,Sarcoidosis
+I feel irritation while peeing,Urinary Tract Infection
+I experience breathing difficulty,Sarcoidosis
+I feel pain behind breastbone,GERD
+I suddenly feel weakness on one side of my body,Stroke
+I feel difficulty understanding speech,Stroke
+I feel numbness in limbs,Vasculitis
+I feel breathless even with small efforts,COPD
+I feel dizzy with chest pain,Heart Attack
+I feel jittery often,Anxiety Disorder
+I feel chest tightness with mild activity,Asthma
+I feel tremors while sitting,Parkinson's Disease
+I feel difficulty with fine movements,Parkinson's Disease
+I experience chills and muscle pain,Q Fever
+I feel tired and sick,Typhoid Fever
+I experience chest tightness with anxiety,Anxiety Disorder
+I have indigestion and pain,Gastritis
+I feel rigid muscles,Parkinson's Disease
+I have difficulty relaxing,Anxiety Disorder
+I have severe chest pain spreading to my left arm,Heart Attack
+I have reduced side vision,Glaucoma
+I have aching joints,Osteoarthritis
+I experience loose motions,Diarrhea
+I feel shortness of breath,Anemia
+I experience eye irritation in windy weather,Dry Eye Syndrome
+I struggle to breathe while walking slowly,COPD
+I have burning sensation after meals,GERD
+I feel chest heaviness and shortness of breath,COPD
+I feel stomach burning sensation,Gastritis
+I have persistent fever,Typhoid Fever
+I have joint discomfort,Vasculitis
+I have cramps and watery stools,Diarrhea
+I feel dryness while blinking,Dry Eye Syndrome
+I have pelvic pain,Urinary Tract Infection
+I feel persistent fatigue,Sarcoidosis
+I experience muscle soreness,Vasculitis
+I feel discomfort while urinating,Urinary Tract Infection
+I feel lightheaded,Anemia
+I feel anxious most of the time,Anxiety Disorder
+I have to ask people to repeat,Hearing Loss
+I have prolonged cough,Sarcoidosis
+I cough up phlegm every morning,COPD
+I have chills with fever,Typhoid Fever
+I have difficulty walking suddenly,Stroke
+I experience ringing in my ears,Hearing Loss
+I have chest tightness and fatigue,COPD
+I have night sweats,Q Fever
+I have recurring severe headaches,Migraine
+I have low energy most days,Depression
+I have trouble turning while walking,Parkinson's Disease
+I have eye pain with redness,Glaucoma
+I feel chest pain when breathing deeply,Pneumonia
+I experience sweating and breathing difficulty,Pneumonia
+I have trouble hearing conversations,Hearing Loss
+I have frequent stools with pain,Diarrhea
+I feel excessive hunger,Diabetes
+I experience rapid heartbeat,Anxiety Disorder
+My eyes feel uncomfortable after screen use,Dry Eye Syndrome
+I notice hearing difficulty in crowds,Hearing Loss
+I experience ear ringing,Hearing Loss
+I experience occasional nosebleeds,Hypertension
+I have difficulty initiating movement,Parkinson's Disease
+I have chest pain while breathing,Sarcoidosis
+I have coughing fits at night,Asthma
+I feel pain in hands,Osteoarthritis
+I have joint pain after activity,Osteoarthritis
+I notice wheezing after laughing,Asthma
+I feel stomach pain and nausea,Gastritis
+I feel intense headache after poor sleep,Migraine
+I feel loss of balance abruptly,Stroke
+I feel chest discomfort after meals,GERD
+I feel pain during urination,Urinary Tract Infection
+I notice slow wound healing,Diabetes
+I feel pain after urinating,Urinary Tract Infection
+I feel itchy and dry eyes,Dry Eye Syndrome
+I have joint pain and stiffness,Osteoarthritis
+I feel fatigue and thirst,Diabetes
+I experience dryness with contact lenses,Dry Eye Syndrome
+I have loss of appetite,Typhoid Fever
+I experience headache with light sensitivity,Migraine
+I experience cold sweats with chest pain,Heart Attack
+I feel breathless climbing stairs,Anemia
+I feel pulsating headache,Migraine
+I feel stinging in my eyes,Dry Eye Syndrome
+I feel fear and nervousness,Anxiety Disorder
+I have headache lasting several hours,Migraine
+I experience cough without mucus,Sarcoidosis
+I feel intense chest pain while resting,Heart Attack
+I have persistent cough and weakness,COPD
+I feel sharp chest pain with cough,Pneumonia
+I notice dryness in the evening,Dry Eye Syndrome
+I have blurred vision and fatigue,Multiple Sclerosis
+I have chest pressure and shortness of breath,Heart Attack
+I experience malaise and fever,Typhoid Fever
+I experience chest tightness,Sarcoidosis
+I have reduced motivation,Depression
+I have sweating at night,Q Fever
+I experience balance problems,Multiple Sclerosis
+My eyes feel tired and dry,Dry Eye Syndrome
+I experience watery bowel movements,Diarrhea
+I have trouble raising one arm,Stroke
+I have pain with urination,Urinary Tract Infection
+I have heartburn and sour taste,GERD
+I experience diarrhea with fever,Typhoid Fever
+I feel worthless,Depression
+I have trouble sleeping due to worry,Anxiety Disorder
+I feel burning sensation in my chest after eating,GERD
+I experience constipation with fever,Typhoid Fever
+I have skin discoloration,Vasculitis
+I have difficulty bending joints,Osteoarthritis
+I experience extreme tiredness,Multiple Sclerosis
+I have fatigue and rapid breathing,Pneumonia
+I feel difficulty breathing while lying down,Asthma
+I have weakness and headaches,Anemia
+I feel burning in my throat,GERD
+I have upper abdominal discomfort,Gastritis
+I notice slow walking,Parkinson's Disease
+I notice gradual hearing decline,Hearing Loss
+I experience fatigue with activity,Anemia
+I feel tired after meals,Diabetes
+I experience reduced facial expression,Parkinson's Disease
+I experience chest pain and cough,Sarcoidosis
+I feel fatigue and joint pain,Vasculitis
+I experience weakness,Vasculitis
+I feel tired with headache,Q Fever
+I feel discomfort in my eyes,Glaucoma
+I feel very thirsty and tired,Diabetes
+I experience burning sensation in my eyes,Dry Eye Syndrome
+I feel nausea with eye pain,Glaucoma
+I feel nausea with stomach ache,Gastritis
+I feel bloated after eating,Gastritis
+I experience fever and fatigue,Vasculitis
+I have a dry cough and difficulty breathing,Asthma
+I experience nerve pain,Vasculitis
+I have stiffness in my limbs,Parkinson's Disease
+I have frequent loose stools,Diarrhea
+I feel constant sadness,Depression
+I feel tired after minimal activity,COPD
+I feel numbness in my limbs,Multiple Sclerosis
+I feel sad and hopeless,Depression
+I feel weakness and fatigue,Sarcoidosis
+I have body aches and fever,Typhoid Fever
+I notice vision problems,Multiple Sclerosis
+I have sudden severe chest pain,Heart Attack
+I feel burning while urinating,Urinary Tract Infection
+I have ongoing breathing difficulty,COPD
+I have weakness in my leg,Stroke
+I feel breathless on exertion,Sarcoidosis
+I move more slowly than before,Parkinson's Disease
+I feel abdominal discomfort,Diarrhea
+I have blurred vision and fatigue,Diabetes
+I feel difficulty concentrating,Multiple Sclerosis
+I experience regurgitation,GERD
+I have cloudy urine,Urinary Tract Infection
+I feel pain in chest during breathing,Pneumonia
+I have lung discomfort,Sarcoidosis
+I experience sudden chest discomfort,Heart Attack
+I feel tired and breathless,Sarcoidosis
+I experience sudden dizziness,Stroke
+I have indigestion after eating,GERD
+I have chest pain and vomiting,Heart Attack
+I feel eye pressure worsening,Glaucoma
+I experience chest discomfort and cough,Asthma
+I have a productive cough and fever,Pneumonia
+I feel breathless while talking,COPD
+I feel reduced hearing ability,Hearing Loss
+My eyes feel sore and dry,Dry Eye Syndrome
+I feel emotionally drained,Depression
+I experience rapid heartbeat,Anemia
+I have eye pain and blurred vision,Glaucoma
+I experience weight loss,Diabetes
+I have diarrhea with bloating,Diarrhea
+I feel muscle stiffness,Multiple Sclerosis
+I feel cold often,Anemia
+I experience head pressure and fatigue,Hypertension
+I feel tired and weak,Anemia
+I feel panic suddenly,Anxiety Disorder
+I experience visual disturbances before headache,Migraine
+I experience anxiety attacks,Anxiety Disorder
+I struggle with soft sounds,Hearing Loss
+I experience discomfort after meals,Gastritis
+I feel tingling sensations,Multiple Sclerosis
+I experience chest tightness and fever,Pneumonia
+I feel sudden loss of coordination,Stroke
+I feel tired and depressed,Depression
+I have stomach cramps,Gastritis
+I have ongoing fatigue,Anemia
+I have urinary urgency,Urinary Tract Infection
+I experience wheezing when exposed to dust,Asthma
+I feel knee pain while walking,Osteoarthritis
+I experience muscle aches,Q Fever
+I feel pain behind my eyes,Migraine
+I urinate frequently,Diabetes
+I feel headache and weakness,Q Fever
+I feel urgent need to use toilet,Diarrhea
+I notice trouble hearing phone calls,Hearing Loss
+I feel nausea with head pain,Migraine
+I have stomach pain and loose stools,Diarrhea
+I feel crushing pressure in my chest,Heart Attack
+I experience occasional blurred vision,Hypertension
+I have chills and a high fever,Pneumonia
+I experience joint soreness,Osteoarthritis
+I experience stomach pain when hungry,Gastritis
+I feel fatigue with fever,Q Fever
+I experience frequent respiratory infections,COPD
+I feel empty and unmotivated,Depression
+I feel weakness and thirst,Diabetes
+I experience reduced joint movement,Osteoarthritis
+I notice vision narrowing,Glaucoma
+I experience headache and weakness,Typhoid Fever
+I have eye redness and dryness,Dry Eye Syndrome
+I experience chest pain with sweating,Heart Attack
+My eyes feel dry and irritated,Dry Eye Syndrome
+I feel coordination difficulties,Multiple Sclerosis
+I have trouble breathing during allergies,Asthma
+I feel pain radiating to my jaw,Heart Attack
+I have wheezing and cough in the evening,Asthma
+I experience halos around lights,Glaucoma
+I have cough with yellow mucus,Pneumonia
+I have fever and chills,Q Fever
+I have frequent urge to urinate,Urinary Tract Infection
+I feel weakness due to diarrhea,Diarrhea
+I experience shortness of breath from anxiety,Anxiety Disorder
+I feel fatigue and fever,Typhoid Fever
+I have dry mouth,Diabetes
+I feel upset stomach frequently,Gastritis
+I have abdominal cramps and diarrhea,Diarrhea
+I have low mood daily,Depression
+I experience joint pain and fever,Q Fever
+I feel faint sometimes,Anemia
+I feel unexplained pain,Vasculitis
+I feel unwell with fever,Q Fever
+I experience lower abdominal pain,Urinary Tract Infection
+I have chronic joint pain,Osteoarthritis
+I feel fullness quickly,Gastritis
+I feel pain behind my eyes,Glaucoma
+I have high fever and weakness,Pneumonia
+I experience frequent bowel movements,Diarrhea
+I have frequent heartburn,GERD
+I experience incomplete bladder emptying,Urinary Tract Infection
+I feel swelling in joints,Osteoarthritis
+I have tremors in my hands,Parkinson's Disease
+I notice headaches in the morning,Hypertension
+I feel shortness of breath after climbing stairs,Asthma
+I have frequent headaches,Hypertension
+I notice drooping on one side of my face,Stroke
+I feel abdominal pain and nausea,Gastritis
+I feel very weak with chest discomfort,Pneumonia
+I feel joint discomfort,Osteoarthritis
+I feel throbbing pain on one side of my head,Migraine
+I feel tired with mild headaches,Hypertension
+I experience stiffness after rest,Osteoarthritis
+I experience dizziness,Anemia
+I feel breathless during routine tasks,Asthma
+I have prolonged fever,Typhoid Fever
+I notice slurred speech,Stroke
+I have sweating and trembling,Anxiety Disorder
+I struggle to hear in noisy places,Hearing Loss
+I feel headache and fever,Typhoid Fever
+I feel tingling sensations,Vasculitis
+I have recurring neurological symptoms,Multiple Sclerosis
+I experience strong-smelling urine,Urinary Tract Infection
+I experience skin rash,Vasculitis
+I feel very weak with fever,Typhoid Fever
+I have pale skin,Anemia
+I feel uneasy with head heaviness,Hypertension
+I feel dizzy when standing up,Hypertension
+I feel imbalance with hearing issues,Hearing Loss
+I feel discomfort after spicy food,GERD
+I have persistent fatigue,Vasculitis
+I feel chest pain when lying down,GERD
+I have difficulty hearing the TV,Hearing Loss
+I feel weak with headaches,Hypertension
+I feel lightheaded at times,Hypertension
+I feel headache with fever,Q Fever
+I feel increased appetite,Diabetes
+I experience tiredness daily,Anemia
+I experience wheezing and tiredness,COPD
+I experience frequent urination at night,Urinary Tract Infection
+I experience blurred vision episodes,Glaucoma
+I feel uneasy without reason,Anxiety Disorder
+I feel nausea with reflux,GERD
+I experience appetite changes,Depression
+I experience fatigue and muscle pain,Q Fever
+I experience morning stiffness,Osteoarthritis
+I feel pressure in lower abdomen,Urinary Tract Infection
+My eyes feel dry throughout the day,Dry Eye Syndrome
+I have numbness in my arms,Multiple Sclerosis
+I feel pressure in my eyes,Glaucoma
+I experience long-term fatigue,Sarcoidosis
+I experience headache triggered by stress,Migraine
+I feel sudden severe headache,Stroke
+I have fever and severe headache,Q Fever
+I experience dehydration with diarrhea,Diarrhea
+I experience muscle weakness,Multiple Sclerosis
+I feel general weakness,Vasculitis
+I feel short of breath while dressing,COPD
+I experience reflux at night,GERD
+I feel heaviness in my chest,Heart Attack
+I feel muscle stiffness,Parkinson's Disease
+I feel nervous and restless,Anxiety Disorder
+I have dry cough,Sarcoidosis
+I experience headache with flashing lights,Migraine

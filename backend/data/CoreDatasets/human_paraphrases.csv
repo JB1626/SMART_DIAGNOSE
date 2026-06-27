@@ -1,0 +1,77 @@
+question,concept_type
+Can you explain what this condition is?,Definition
+What exactly does this disease mean?,Definition
+I don’t understand what this illness actually is,Definition
+What is this medical condition about?,Definition
+Can you describe this condition in simple terms?,Definition
+What does this disease involve?,Definition
+What kind of illness is this?,Definition
+Can you give a basic explanation of this?,Definition
+What does having this condition mean?,Definition
+What is this health problem?,Definition
+
+My eyes hurt and my vision feels blurry,Symptoms
+I feel pressure and pain around my eyes,Symptoms
+My eyesight has been getting worse,Symptoms
+I often get headaches along with eye discomfort,Symptoms
+Something feels wrong with my vision,Symptoms
+I notice changes in how clearly I can see,Symptoms
+My eyes feel strained and painful,Symptoms
+I have trouble seeing properly,Symptoms
+I keep feeling discomfort in my eyes,Symptoms
+There are noticeable changes in my eyesight,Symptoms
+
+Why does this condition happen?,Causes
+What leads to this problem?,Causes
+What could cause this disease?,Causes
+Why does someone develop this condition?,Causes
+What are the reasons behind this illness?,Causes
+How does this problem start?,Causes
+What factors contribute to this condition?,Causes
+Why would a person get this disease?,Causes
+What brings about this medical issue?,Causes
+How does this disease develop?,Causes
+
+How do doctors usually find this condition?,Diagnosis
+How would a doctor check for this?,Diagnosis
+What tests are done to confirm it?,Diagnosis
+How is this condition detected?,Diagnosis
+How do doctors know someone has this?,Diagnosis
+What is the process to identify this disease?,Diagnosis
+How is this illness diagnosed?,Diagnosis
+What kind of tests would be done?,Diagnosis
+How does a doctor confirm this problem?,Diagnosis
+How is this health issue discovered?,Diagnosis
+
+Is there any cure for this?,Treatment
+How is this condition usually treated?,Treatment
+What can be done to manage this problem?,Treatment
+What are the options to treat this?,Treatment
+How do doctors handle this condition?,Treatment
+What kind of treatment is available?,Treatment
+Can this condition be treated?,Treatment
+What helps in managing this illness?,Treatment
+How is this health problem managed?,Treatment
+What treatments are commonly used?,Treatment
+
+Can this condition be prevented?,Prevention
+How can someone avoid getting this?,Prevention
+Is there a way to reduce the risk?,Prevention
+What can be done to prevent this problem?,Prevention
+How do people protect themselves from this?,Prevention
+Are there steps to avoid this condition?,Prevention
+How can the chances of getting this be lowered?,Prevention
+Is prevention possible for this illness?,Prevention
+What measures help prevent this disease?,Prevention
+What precautions should be taken?,Prevention
+
+What happens if this is left untreated?,Complications
+What problems can occur because of this?,Complications
+How serious can this condition become?,Complications
+What are the possible long-term effects?,Complications
+What could go wrong if this progresses?,Complications
+What complications might develop?,Complications
+How bad can this disease get?,Complications
+What issues can arise over time?,Complications
+What are the risks if this isn’t treated?,Complications
+What damage can this condition cause?,Complications

@@ -1,0 +1,66 @@
+{
+  "openers": {
+    "strong": [
+      "You demonstrated a strong understanding of the topic.",
+      "Your answer clearly explains the key ideas."
+    ],
+    "partial": [
+      "You have some correct understanding of the topic.",
+      "You mentioned some important points correctly."
+    ],
+    "weak": [
+      "You attempted the question, but key ideas were missing.",
+      "Your answer shows limited understanding of the topic."
+    ]
+  },
+
+  "acknowledgement": {
+    "important_present": [
+      "You correctly mentioned important contributing factors such as {concepts}.",
+      "You identified relevant risk factors including {concepts}."
+    ],
+    "supplementary_present": [
+      "You also included additional supporting details like {concepts}."
+    ]
+  },
+
+  "core_gap": {
+    "missing_critical": [
+      "However, the core mechanism behind the condition was not explained.",
+      "The most important underlying process of the disease was missing."
+    ],
+    "missing_multiple_critical": [
+      "Several core mechanisms of the disease were not addressed.",
+      "The fundamental processes that define the disease were missing."
+    ]
+  },
+
+  "improvement_guidance": {
+    "critical": [
+      "To improve, focus on explaining how the disease develops at a biological or physiological level.",
+      "Try to describe the underlying mechanism rather than only listing risk factors."
+    ],
+    "important": [
+      "You could strengthen your answer by including additional major contributing factors.",
+      "Consider expanding on the main causes involved."
+    ],
+    "supplementary": [
+      "Including background or genetic factors would further improve completeness."
+    ]
+  },
+
+  "closing": {
+    "encouraging": [
+      "With a bit more focus on mechanisms, your answer will improve significantly.",
+      "Reviewing the core concept will help you perform much better next time."
+    ],
+    "neutral": [
+      "Revisiting this topic will help reinforce your understanding."
+    ]
+  }
+}
+
+
+
+
+

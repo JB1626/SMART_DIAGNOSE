@@ -1,0 +1,51 @@
+{
+  "definition": {
+    "templates": [
+      "What is {disease}?",
+      "Define {disease}.",
+      "Explain what {disease} is."
+    ]
+  },
+  "causes": {
+    "templates": [
+      "What causes {disease}?",
+      "List the causes of {disease}.",
+      "Why does {disease} occur?"
+    ]
+  },
+  "symptoms": {
+    "templates": [
+      "What are the common symptoms of {disease}?",
+      "How does {disease} usually present?",
+      "What symptoms are seen in {disease}?"
+    ]
+  },
+  "diagnosis": {
+    "templates": [
+      "How is {disease} diagnosed?",
+      "What tests are used to diagnose {disease}?",
+      "Explain the diagnosis of {disease}."
+    ]
+  },
+  "treatment": {
+    "templates": [
+      "How is {disease} treated?",
+      "What are the treatment options for {disease}?",
+      "Explain the management of {disease}."
+    ]
+  },
+  "complications": {
+    "templates": [
+      "What complications can occur in {disease}?",
+      "What happens if {disease} is left untreated?",
+      "List possible complications of {disease}."
+    ]
+  },
+  "prevention": {
+    "templates": [
+      "How can {disease} be prevented?",
+      "What preventive measures reduce the risk of {disease}?",
+      "Explain prevention strategies for {disease}."
+    ]
+  }
+}
